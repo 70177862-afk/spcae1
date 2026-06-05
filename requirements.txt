@@ -1,0 +1,14 @@
+streamlit
+streamlit-autorefresh
+plotly
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+prophet
+pydeck
+altair
+pillow
+scipy
+joblib
